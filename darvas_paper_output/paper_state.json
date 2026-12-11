@@ -9,10 +9,10 @@
       "initial_stop": 491.11580609130857,
       "trailing_stop": 515.0573999999999,
       "high_close": 572.286,
-      "last_price": 534.9500122070312,
-      "market_value": 6419.400146484375,
-      "unrealized_pnl": -450.0920831156236,
-      "unrealized_return_pct": -0.06552042975989099
+      "last_price": 504.45001220703125,
+      "market_value": 6053.400146484375,
+      "unrealized_pnl": -816.0920831156236,
+      "unrealized_return_pct": -0.11879947685203854
     },
     "LENSKART.NS": {
       "shares": 14,
@@ -22,10 +22,10 @@
       "initial_stop": 646.8537243652344,
       "trailing_stop": 667.4850219726562,
       "high_close": 741.6500244140625,
-      "last_price": 712.4000244140625,
-      "market_value": 9973.600341796875,
-      "unrealized_pnl": -57.01958366348845,
-      "unrealized_return_pct": -0.005684552309549451
+      "last_price": 711.2000122070312,
+      "market_value": 9956.800170898438,
+      "unrealized_pnl": -73.81975456192595,
+      "unrealized_return_pct": -0.0073594409030046
     },
     "MOTHERSON.NS": {
       "shares": 84,
@@ -35,10 +35,10 @@
       "initial_stop": 154.92952548217772,
       "trailing_stop": 154.92952548217772,
       "high_close": 169.69000244140625,
-      "last_price": 167.1999969482422,
-      "market_value": 14044.799743652344,
-      "unrealized_pnl": 35.83948729889744,
-      "unrealized_return_pct": 0.0025583260030053443
+      "last_price": 165.19000244140625,
+      "market_value": 13875.960205078125,
+      "unrealized_pnl": -133.0000512753213,
+      "unrealized_return_pct": -0.00949392737515992
     },
     "BPCL.NS": {
       "shares": 37,
@@ -48,10 +48,10 @@
       "initial_stop": 286.426,
       "trailing_stop": 287.909994506836,
       "high_close": 319.8999938964844,
-      "last_price": 290.6499938964844,
-      "market_value": 10754.049774169922,
-      "unrealized_pnl": -832.5135764142997,
-      "unrealized_return_pct": -0.0718516398024374
+      "last_price": 299.1499938964844,
+      "market_value": 11068.549774169922,
+      "unrealized_pnl": -518.0135764142997,
+      "unrealized_return_pct": -0.044708129644687115
     },
     "BAJFINANCE.NS": {
       "shares": 9,
@@ -61,13 +61,15 @@
       "initial_stop": 938.2197756347656,
       "trailing_stop": 1005.3000000000001,
       "high_close": 1117.0,
-      "last_price": 1091.0999755859375,
-      "market_value": 9819.899780273438,
-      "unrealized_pnl": 416.38157087343643,
-      "unrealized_return_pct": 0.04427933903049293
+      "last_price": 1072.0999755859375,
+      "market_value": 9648.899780273438,
+      "unrealized_pnl": 245.38157087343643,
+      "unrealized_return_pct": 0.026094655788314065
     }
   },
   "buys": {},
-  "sells": {},
-  "last_processed": "2026-12-03"
+  "sells": {
+    "BLUEJET.NS": "trailing_stop"
+  },
+  "last_processed": "2026-12-11"
 }
