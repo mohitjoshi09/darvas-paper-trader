@@ -1,0 +1,2 @@
+ticker,entry_date,exit_date,shares,entry_price,exit_price,initial_stop,exit_reason,costs,net_pnl,return_pct
+BLUEJET.NS,2026-11-06,2026-12-15,12,572.286,495.752,491.11580609130857,trailing_stop,3.8449367999999993,-922.2529367999989,-0.13425343620393038
