@@ -9,10 +9,10 @@
       "initial_stop": 646.8537243652344,
       "trailing_stop": 667.4850219726562,
       "high_close": 741.6500244140625,
-      "last_price": 726.9500122070312,
-      "market_value": 10177.300170898438,
-      "unrealized_pnl": 146.68024543807405,
-      "unrealized_return_pct": 0.014623248266616188
+      "last_price": 727.5,
+      "market_value": 10185.0,
+      "unrealized_pnl": 154.38007453963655,
+      "unrealized_return_pct": 0.015390880692007792
     },
     "MOTHERSON.NS": {
       "shares": 84,
@@ -22,10 +22,10 @@
       "initial_stop": 154.92952548217772,
       "trailing_stop": 154.92952548217772,
       "high_close": 170.42999267578125,
-      "last_price": 167.5500030517578,
-      "market_value": 14074.200256347656,
-      "unrealized_pnl": 65.23999999420994,
-      "unrealized_return_pct": 0.004657019421881921
+      "last_price": 169.0,
+      "market_value": 14196.0,
+      "unrealized_pnl": 187.0397436465537,
+      "unrealized_return_pct": 0.013351436525185804
     },
     "BPCL.NS": {
       "shares": 37,
@@ -35,10 +35,10 @@
       "initial_stop": 286.426,
       "trailing_stop": 287.909994506836,
       "high_close": 319.8999938964844,
-      "last_price": 298.04998779296875,
-      "market_value": 11027.849548339844,
-      "unrealized_pnl": -558.7138022443778,
-      "unrealized_return_pct": -0.04822083868520049
+      "last_price": 295.29998779296875,
+      "market_value": 10926.099548339844,
+      "unrealized_pnl": -660.4638022443778,
+      "unrealized_return_pct": -0.05700256255976675
     },
     "BAJFINANCE.NS": {
       "shares": 9,
@@ -48,10 +48,10 @@
       "initial_stop": 938.2197756347656,
       "trailing_stop": 1005.3000000000001,
       "high_close": 1117.0,
-      "last_price": 1086.5999755859375,
-      "market_value": 9779.399780273438,
-      "unrealized_pnl": 375.88157087343643,
-      "unrealized_return_pct": 0.03997244036787162
+      "last_price": 1072.5999755859375,
+      "market_value": 9653.399780273438,
+      "unrealized_pnl": 249.88157087343643,
+      "unrealized_return_pct": 0.026573200084160874
     },
     "COROMANDEL.NS": {
       "shares": 6,
@@ -61,13 +61,13 @@
       "initial_stop": 1951.7885512695314,
       "trailing_stop": 1951.7885512695314,
       "high_close": 2098.948852294922,
-      "last_price": 2061.199951171875,
-      "market_value": 12367.19970703125,
-      "unrealized_pnl": -230.2715146724131,
-      "unrealized_return_pct": -0.018279185609544224
+      "last_price": 2095.5,
+      "market_value": 12573.0,
+      "unrealized_pnl": -24.471221703663105,
+      "unrealized_return_pct": -0.0019425503160906332
     }
   },
   "buys": {},
   "sells": {},
-  "last_processed": "2026-12-16"
+  "last_processed": "2026-12-17"
 }
